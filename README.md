@@ -1,4 +1,4 @@
-# 🏦 Data Quality d'un référentiel tiers en crédit-bail : remédiation et détection des défaillances
+# 🏦 Data Quality et risque de crédit : fiabiliser un référentiel clients sous Dataiku
 
 ![Dataiku](https://img.shields.io/badge/Dataiku-15.3-2AB1AC?style=flat-square&logo=dataiku&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
