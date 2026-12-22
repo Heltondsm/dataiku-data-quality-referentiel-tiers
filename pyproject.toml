@@ -1,0 +1,18 @@
+# Règles de qualité du code du projet (Ruff, Pylint, Bandit).
+# Vérifier tout le code :
+#   ruff check code_recettes simulation
+#   PYTHONPATH=code_recettes/bibliotheque pylint code_recettes simulation
+#   bandit -r code_recettes simulation
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "PL", "N", "I", "RUF"]
+
+[tool.pylint.main]
+disable = ["import-error"]      # le module dataiku n'existe que dans Dataiku
+
+[tool.pylint.format]
+max-line-length = 120

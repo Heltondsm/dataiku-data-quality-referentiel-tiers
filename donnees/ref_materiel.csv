@@ -1,0 +1,8 @@
+type_materiel,decote_annuelle,montant_mini,montant_maxi
+Véhicule utilitaire,0.2,18000,55000
+Poids lourd,0.15,60000,160000
+Engin de chantier,0.12,35000,180000
+Matériel médical,0.18,15000,120000
+Équipement de cuisine,0.25,8000,60000
+Machine-outil,0.1,40000,250000
+Informatique,0.33,5000,40000

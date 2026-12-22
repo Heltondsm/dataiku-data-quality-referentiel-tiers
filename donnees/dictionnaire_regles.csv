@@ -1,0 +1,13 @@
+code_regle,dimension,libelle,definition,seuil,bloquante,proprietaire
+R01,Exhaustivité,SIREN vide,Le client n'a aucun SIREN saisi,,non,Équipe référentiel
+R02,Exactitude,Format de SIREN invalide,Après nettoyage le numéro n'a ni 9 chiffres (SIREN) ni 14 chiffres (SIRET),,non,Équipe référentiel
+R03,Exactitude,SIRET saisi à la place du SIREN,14 chiffres saisis : on garde les 9 premiers (correction automatique),,non,Équipe référentiel
+R04,Exactitude,Clé de contrôle fausse,Le SIREN a 9 chiffres mais ne respecte pas l'algorithme de Luhn (faute de frappe),,non,Équipe référentiel
+R05,Exactitude,SIREN inconnu de SIRENE,Le SIREN a une clé valide mais n'existe pas dans SIRENE,,non,Équipe référentiel
+R06,Cohérence,Entreprise cessée,Le client a un contrat en cours mais l'entreprise est cessée dans SIRENE,,non,Risque de crédit
+R07,Cohérence,Nom incohérent avec SIRENE,La raison sociale saisie ne ressemble pas au nom SIRENE du SIREN saisi (SIREN d'une autre entreprise),,non,Équipe référentiel
+R08,Unicité,Doublon client,Le même SIREN porte plusieurs numéros clients pour la même entreprise,,non,Équipe référentiel
+R09,Exhaustivité,Contrat incomplet,Un contrat du client n'a pas de montant ou pas de date de début,0.02,oui,Back-office contrats
+R10,Fraîcheur,Données SIRENE trop anciennes,La dernière collecte SIRENE date de plus de N jours,7,oui,Équipe data
+R11,Exactitude,SIREN mal formaté,Espaces ou points dans le SIREN (correction automatique),,non,Équipe référentiel
+R12,Exhaustivité,Part de l'encours surveillable,Part de l'encours portée par des clients identifiés par un SIREN vérifié,0.85,oui,Risque de crédit

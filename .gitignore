@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+donnees/clients_brut.csv
+donnees/contrats.csv
+donnees_mesure/
