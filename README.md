@@ -7,7 +7,7 @@
 ![BODACC](https://img.shields.io/badge/Open%20data-BODACC-0f62fe?style=flat-square)
 ![Qualité du code](https://img.shields.io/badge/Pylint-10%2F10-22c55e?style=flat-square)
 
-Un loueur de matériel professionnel (crédit-bail) suit **1 788 clients** pour **118,7 M€ d'encours**. Quand un client entre en redressement ou en liquidation, il a **deux mois** pour déclarer sa créance au mandataire. Encore faut-il le savoir : avec un référentiel clients mal tenu (SIREN faux, doublons, noms mal saisis), une partie du portefeuille est tout simplement invisible. **J'ai construit dans Dataiku une chaîne qui corrige le référentiel, croise chaque client avec les annonces du BODACC et sort chaque matin la liste des créances à déclarer en premier : 99 % de l'encours devient surveillable, contre 93,8 % au départ.**
+Un loueur de matériel professionnel (crédit-bail) suit **1 788 clients** pour **118,7 M€ d'encours**. Quand un client entre en redressement ou en liquidation, il a **deux mois** pour déclarer sa créance au mandataire. Encore faut-il le savoir : avec un référentiel clients mal tenu (SIREN faux, doublons, noms mal saisis), une partie du portefeuille est tout simplement invisible. **J'ai construit dans Dataiku une chaîne qui corrige le référentiel, croise chaque client avec les annonces du BODACC et sort à chaque passage la liste des créances à déclarer en premier : 99 % de l'encours devient surveillable, contre 93,8 % au départ.**
 
 ---
 
