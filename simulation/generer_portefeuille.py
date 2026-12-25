@@ -13,8 +13,8 @@ Sorties :
     donnees/ref_materiel.csv   la table de référence des matériels
     donnees_mesure/verite_terrain.csv      les erreurs cachées (pour la mesure finale)
 
-Lancer depuis le dossier Projet_Dataiku :
-    /opt/anaconda3/bin/python simulation/generer_portefeuille.py
+Lancer depuis la racine du projet :
+    python simulation/generer_portefeuille.py
 """
 import csv
 import json
@@ -27,8 +27,7 @@ from pathlib import Path
 DOSSIER = Path(__file__).resolve().parent.parent
 # bibliothèque commune avec les recettes Dataiku
 sys.path.insert(0, str(DOSSIER / "code_recettes" / "bibliotheque"))
-# pylint: disable-next=wrong-import-position
-from outils_referentiel import (  # noqa: E402
+from outils_referentiel import (
     LONGUEUR_SIREN,
     URL_RECHERCHE_ENTREPRISES,
     appeler_api,
@@ -320,7 +319,7 @@ def ecrire(chemin, lignes):
 def main():
     """Fabrique et écrit le portefeuille simulé."""
     # hasard de simulation, sans enjeu de sécurité
-    hasard = random.Random(GRAINE)  # nosec B311
+    hasard = random.Random(GRAINE)
     print("1. Entreprises saines")
     saines = entreprises_saines()
     print("2. Entreprises en procédure collective")

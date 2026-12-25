@@ -4,3 +4,4 @@ __pycache__/
 donnees/clients_brut.csv
 donnees/contrats.csv
 donnees_mesure/
+export_dataiku/
